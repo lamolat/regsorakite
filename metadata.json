@@ -1,0 +1,5 @@
+{
+  "name": "Kite Video Generator",
+  "description": "An application to generate videos using the Kite API from text prompts.",
+  "requestFramePermissions": []
+}
